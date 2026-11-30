@@ -1,0 +1,60 @@
+@{
+    ViewData["Title"] = "Sobre";
+}
+
+<h1>Sobre o Equinox Project</h1>
+<p class="lead">
+    O Equinox é um projeto open-source de referência que mostra como construir uma aplicação
+    .NET 10 bem estruturada, aplicando boas práticas de arquitetura em um cenário simples de cadastro de clientes.
+</p>
+
+<h2 class="mt-4">Principais funcionalidades</h2>
+<div class="row">
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-users"></i> Cadastro de clientes</h5>
+                <p class="card-text">Listagem, detalhes, criação, edição e remoção de clientes, com validação dos dados via FluentValidation.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-history"></i> Histórico de alterações</h5>
+                <p class="card-text">Cada mudança em um cliente é gravada como evento (Event Sourcing), permitindo ver quem fez o quê e quando.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-lock"></i> Login e permissões</h5>
+                <p class="card-text">Autenticação com ASP.NET Identity e autorização por claims: só quem tem permissão pode cadastrar, editar ou remover clientes.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-plug"></i> API REST</h5>
+                <p class="card-text">As mesmas operações estão disponíveis em uma Web API documentada com Swagger UI.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-8 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-layer-group"></i> Arquitetura</h5>
+                <p class="card-text">
+                    Camadas separadas no estilo DDD (Domain Model Pattern), CQRS com MediatR para separar comandos de consultas,
+                    AutoMapper para mapeamento e EF Core para persistência, seguindo princípios SOLID e Clean Code.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<p class="mt-3">
+    Código-fonte disponível no <a href="https://github.com/EduardoPires/EquinoxProject" target="_blank">GitHub do Equinox</a>.
+</p>
